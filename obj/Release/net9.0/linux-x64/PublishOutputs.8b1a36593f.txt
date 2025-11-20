@@ -1,0 +1,2 @@
+/Users/dmytro/RiderProjects/LaundryBot/bin/Release/net9.0/linux-x64/publish/LaundryBot.pdb
+/Users/dmytro/RiderProjects/LaundryBot/bin/Release/net9.0/linux-x64/publish/LaundryBot
